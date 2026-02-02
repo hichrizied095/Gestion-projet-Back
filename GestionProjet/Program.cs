@@ -1,16 +1,17 @@
 using GestionProjet;
 using GestionProjet.Entities;
 using GestionProjet.Hubs;
+using GestionProjet.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
+using System.Security.Claims;
 using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container
-//builder.Services.AddControllers();
+// Controllers + JSON options
 builder.Services.AddControllers()
     .AddJsonOptions(options =>
     {
@@ -19,12 +20,51 @@ builder.Services.AddControllers()
     });
 
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(c =>
+{
+    c.OperationFilter<SwaggerFileUploadFilter>();
+    c.DocInclusionPredicate((docName, apiDesc) =>
+    {
+        if (apiDesc.ActionDescriptor.DisplayName.Contains("UploadFile"))
+        {
+            return false;
+        }
+        return true;
+    });
 
-// ?? Authentification JWT
+    c.AddSecurityDefinition("Bearer", new Microsoft.OpenApi.Models.OpenApiSecurityScheme
+    {
+        Description = "JWT Authorization header using the Bearer scheme.\r\n\r\n" +
+                      "Entrez: Bearer {votre_token}",
+        Name = "Authorization",
+        In = Microsoft.OpenApi.Models.ParameterLocation.Header,
+        Type = Microsoft.OpenApi.Models.SecuritySchemeType.ApiKey,
+        Scheme = "Bearer"
+    });
+
+    c.AddSecurityRequirement(new Microsoft.OpenApi.Models.OpenApiSecurityRequirement
+    {
+        {
+            new Microsoft.OpenApi.Models.OpenApiSecurityScheme
+            {
+                Reference = new Microsoft.OpenApi.Models.OpenApiReference
+                {
+                    Type = Microsoft.OpenApi.Models.ReferenceType.SecurityScheme,
+                    Id = "Bearer"
+                }
+            },
+            new string[] {}
+        }
+    });
+});
+
+// JWT Authentication
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
     {
+        options.RequireHttpsMetadata = false;
+        options.SaveToken = true;
+
         options.TokenValidationParameters = new TokenValidationParameters
         {
             ValidateIssuer = true,
@@ -34,21 +74,20 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             ValidIssuer = builder.Configuration["Jwt:Issuer"],
             ValidAudience = builder.Configuration["Jwt:Audience"],
             IssuerSigningKey = new SymmetricSecurityKey(
-                Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"])
-            )
+                Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"] ?? "replace-with-your-key"))
         };
 
-        // ?? Très important pour que SignalR récupère l’ID utilisateur
+        // IMPORTANT: allow SignalR to pick up token from query when negotiating
         options.Events = new JwtBearerEvents
         {
             OnMessageReceived = context =>
             {
                 var accessToken = context.Request.Query["access_token"];
-
-                // Si la requête est pour le hub ? récupérer token depuis query
                 var path = context.HttpContext.Request.Path;
+
+                // If the request is for either hub, read token from query
                 if (!string.IsNullOrEmpty(accessToken) &&
-                    path.StartsWithSegments("/NotificationHub"))
+                    (path.StartsWithSegments("/notificationHub") || path.StartsWithSegments("/chatHub")))
                 {
                     context.Token = accessToken;
                 }
@@ -58,22 +97,23 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
         };
     });
 
-
 builder.Services.AddAuthorization();
 
-// ?? Base de données
+// DbContext
 builder.Services.AddDbContext<ApplicationDbContext>(x =>
     x.UseSqlServer(builder.Configuration.GetConnectionString("connectionString")));
 
-
+// SignalR and custom user id provider
 builder.Services.AddSignalR(options =>
 {
     options.EnableDetailedErrors = builder.Environment.IsDevelopment();
-    options.MaximumReceiveMessageSize = 1024 * 1024; // 1MB
+    options.MaximumReceiveMessageSize = 1024 * 1024;
 });
-builder.Services.AddSingleton<IUserIdProvider, CustomUserIdProvider>();
 
-// ?? CORS pour autoriser tous les appels frontend
+builder.Services.AddSingleton<IUserIdProvider, CustomUserIdProvider>();
+builder.Services.AddHostedService<CleanupService>();
+
+// CORS
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll",
@@ -82,14 +122,12 @@ builder.Services.AddCors(options =>
             policy.WithOrigins("http://localhost:4200")
                   .AllowAnyHeader()
                   .AllowAnyMethod()
-                  .AllowCredentials(); // Important pour SignalR avec cookies ou auth
+                  .AllowCredentials();
         });
 });
 
-
 var app = builder.Build();
 
-// Swagger en dev uniquement
 if (app.Environment.IsDevelopment())
 {
     app.UseDeveloperExceptionPage();
@@ -97,16 +135,18 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-// ?? Appliquer CORS
+// Order matters: CORS -> Auth -> MapHubs -> MapControllers
 app.UseCors("AllowAll");
-app.MapHub<NotificationHub>("/NotificationHub");
 
-// ? Ces 2 lignes sont OBLIGATOIRES pour JWT :
-app.UseAuthentication();  // Décoder les tokens
-app.UseAuthorization();   // Appliquer les rôles/droits
+// Authentication/Authorization middleware must be registered before hubs/controllers
+app.UseAuthentication();
+app.UseAuthorization();
+
+// Map Hubs
+app.MapHub<NotificationHub>("/notificationHub");
+app.MapHub<ChatHub>("/chatHub");
 
 // Map controllers
 app.MapControllers();
-app.UseDeveloperExceptionPage();
 
 app.Run();

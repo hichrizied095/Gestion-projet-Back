@@ -1,7 +1,1 @@
-wwwroot\uploads\2ddfbf07-fff3-466b-854c-ead30314ba66_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx
-wwwroot\uploads\3dcb41f6-9ec2-4809-969c-46486f61c046_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx
-wwwroot\uploads\c803819b-c18c-435c-a41f-41ae93885203_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx
-wwwroot\uploads\d403e7a8-2e45-4a5b-b303-9dea6165eb4f_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx
-wwwroot\uploads\d75c39db-70f9-4705-b57e-ec7dd33d3d6c_statistiques-question-5.csv
-wwwroot\uploads\dd343db7-6f1c-4992-9a13-87bafc4ebf5b_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx
-wwwroot\uploads\ee6816e8-2ea3-41c5-ab4e-1e85b5903037_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx
+wwwroot\uploads\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf

@@ -15,6 +15,8 @@
         // 🔹 Lien vers le projet (optionnel)
         public int? ProjectId { get; set; }
         public Project? Project { get; set; }
+        public int? MeetingId { get; set; }
+        public Meeting? Meeting { get; set; }
 
         // 🔹 Infos de la notification
         public string Message { get; set; }

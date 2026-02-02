@@ -3,52 +3,92 @@
   "WorkspaceRootPath": "D:\\ProjetTest\\GestionProjet\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\taskattachmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\taskattachmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\taskitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\taskitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20251001120437_test11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20251001120437_test11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\taskitemdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\taskitemdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20260123142653_mig5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20260123142653_mig5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\customuseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\customuseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\delayreasondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\delayreasondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250930133915_test9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250930133915_test9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\updatetaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\updatetaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\swaggerfileuploadfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\swaggerfileuploadfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20251223121106_mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20251223121106_mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\meetingcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\meetingcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\meetingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\meetingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\cleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\cleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\meetingdecisiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\meetingdecisiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,32 +99,36 @@
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\createtaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\createtaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250919130003_test6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250919130003_test6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\customuseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\customuseridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\taskattachmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\taskattachmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\meetingdecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\meetingdecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\attachment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\meetingattendee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\meetingattendee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\boardcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\boardcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251127125600_test18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GestionProjet\\Migrations\\20251127125600_test18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251127120547_test19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GestionProjet\\Migrations\\20251127120547_test19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -95,48 +139,64 @@
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250820115800_test3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250820115800_test3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250819090711_init11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250819090711_init11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250804185458_init10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250804185458_init10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\decisiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\decisiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\updatetaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\updatetaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\taskitemdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\taskitemdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\chatmessagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\chatmessagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\messagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\delayreasondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\delayreasondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\createtaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\createtaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\entities\\boardcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\entities\\boardcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250725163524_init9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250725163524_init9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250725101044_init8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250725101044_init8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -147,32 +207,8 @@
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\attachmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\attachmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250723081326_init5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250723081326_init5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250721100028_init4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250721100028_init4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250719135002_init3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250719135002_init3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250719090543_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250719090543_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\controllers\\boardcolumnscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -191,44 +227,36 @@
       "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\createboardcolumndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222114534_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GestionProjet\\Migrations\\20251222114534_init1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250717125213_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250717125213_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222114325_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GestionProjet\\Migrations\\20251222114325_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250719133945_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250719133945_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20251222125305_test31.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20251222125305_test31.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250723112752_init7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250723112752_init7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20251223114922_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20251223114922_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250723101119_init6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250723101119_init6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20260123093932_mig4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20260123093932_mig4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250819094353_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250819094353_test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20260123075909_mig3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20260123075909_mig3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250819092744_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250819092744_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20260123215732_mig6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20260123215732_mig6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250901121139_test5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250901121139_test5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250919132029_test7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250919132029_test7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20250925082202_test8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20250925082202_test8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|d:\\projettest\\gestionprojet\\gestionprojet\\migrations\\20260129173630_mig7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A6759DB-0592-4B2B-8D5B-C33C318F3BA9}|GestionProjet\\GestionProjet.csproj|solutionrelative:gestionprojet\\migrations\\20260129173630_mig7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -238,302 +266,336 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20251001120437_test11.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251001120437_test11.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251001120437_test11.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251001120437_test11.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20251001120437_test11.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\ChangePasswordDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\ChangePasswordDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T12:04:38.746Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TaskItemsController.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\TaskItemsController.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\TaskItemsController.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\TaskItemsController.cs",
-              "RelativeToolTip": "GestionProjet\\Controllers\\TaskItemsController.cs",
-              "ViewState": "AgIAAMIAAAAAAAAAAAAAANMAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-17T13:02:10.976Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TaskItem.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\TaskItem.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Entities\\TaskItem.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\TaskItem.cs",
-              "RelativeToolTip": "GestionProjet\\Entities\\TaskItem.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBAAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T10:08:55.724Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CustomUserIdProvider.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\CustomUserIdProvider.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\CustomUserIdProvider.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\CustomUserIdProvider.cs",
-              "RelativeToolTip": "GestionProjet\\CustomUserIdProvider.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T09:02:01.233Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\appsettings.json",
-              "RelativeDocumentMoniker": "GestionProjet\\appsettings.json",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\appsettings.json",
-              "RelativeToolTip": "GestionProjet\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-07-14T10:28:31.328Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TaskItemDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\TaskItemDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\TaskItemDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T11:10:30.451Z"
+              "WhenOpened": "2026-01-23T14:24:22.767Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "TaskItemDetailsDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDetailsDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\TaskItemDetailsDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDetailsDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\TaskItemDetailsDto.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAmwA4AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-25T10:01:00.431Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "20250930133915_test9.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250930133915_test9.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250930133915_test9.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250930133915_test9.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250930133915_test9.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T13:39:16.941Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DelayReasonDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\DelayReasonDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\DelayReasonDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\DelayReasonDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\DelayReasonDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T09:06:15.593Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UpdateTaskItemDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UpdateTaskItemDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\UpdateTaskItemDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UpdateTaskItemDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\UpdateTaskItemDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-21T09:27:35.017Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Program.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Program.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Program.cs",
-              "RelativeToolTip": "GestionProjet\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAABcAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T10:45:18.434Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Entities\\ApplicationDbContext.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\ApplicationDbContext.cs",
-              "RelativeToolTip": "GestionProjet\\Entities\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAkwFcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T10:16:16.308Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
-              "Title": "20250925082202_test8.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250925082202_test8.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250925082202_test8.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250925082202_test8.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250925082202_test8.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T08:22:03.022Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "NotificationHub.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Hubs\\NotificationHub.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Hubs\\NotificationHub.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Hubs\\NotificationHub.cs",
-              "RelativeToolTip": "GestionProjet\\Hubs\\NotificationHub.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T08:43:46.289Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CreateTaskItemDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateTaskItemDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\CreateTaskItemDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateTaskItemDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\CreateTaskItemDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T11:11:09.536Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Attachment.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Attachment.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Attachment.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Attachment.cs",
-              "RelativeToolTip": "GestionProjet\\Entities\\Attachment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-23T09:18:43.394Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Project.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Project.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Project.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Project.cs",
-              "RelativeToolTip": "GestionProjet\\Entities\\Project.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAA5wA4AAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T10:07:32.461Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Notification.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Notification.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Notification.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Notification.cs",
-              "RelativeToolTip": "GestionProjet\\Entities\\Notification.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA6wBUAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T11:32:27.874Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "20250919132029_test7.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250919132029_test7.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250919132029_test7.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250919132029_test7.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250919132029_test7.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T13:20:29.535Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "20250919130003_test6.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250919130003_test6.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250919130003_test6.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250919130003_test6.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250919130003_test6.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAkAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T13:00:05.206Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "TaskAttachmentDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskAttachmentDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\TaskAttachmentDto.cs",
               "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskAttachmentDto.cs",
               "RelativeToolTip": "GestionProjet\\Dto\\TaskAttachmentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-25T10:01:35.874Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "NotificationsController.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\NotificationsController.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\NotificationsController.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\NotificationsController.cs",
-              "RelativeToolTip": "GestionProjet\\Controllers\\NotificationsController.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAAAHUAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "CommentDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CommentDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\CommentDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CommentDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\CommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T12:21:55.078Z"
+              "WhenOpened": "2025-07-14T11:11:49.629Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "20250901121139_test5.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250901121139_test5.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250901121139_test5.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250901121139_test5.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250901121139_test5.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\ApplicationDbContext.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T12:11:40.168Z"
+              "WhenOpened": "2026-01-23T08:03:37.226Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Entities\\User.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\User.cs",
-              "RelativeToolTip": "GestionProjet\\Entities\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Attachment.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Attachment.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Attachment.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Attachment.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\Attachment.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T10:06:40.42Z"
+              "WhenOpened": "2025-07-23T09:18:43.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAiwGoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T11:06:29.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T13:02:44.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskItemsController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\TaskItemsController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\TaskItemsController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\TaskItemsController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\TaskItemsController.cs",
+              "ViewState": "AgIAAFwDAAAAAAAAAAAowFEDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T13:02:10.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20260129173630_mig7.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260129173630_mig7.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20260129173630_mig7.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260129173630_mig7.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20260129173630_mig7.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:36:31.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAALkBAAAAAAAAAADwv9ABAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T13:01:36.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260123142653_mig5.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123142653_mig5.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20260123142653_mig5.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123142653_mig5.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20260123142653_mig5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:26:53.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "20260123215732_mig6.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123215732_mig6.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20260123215732_mig6.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123215732_mig6.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20260123215732_mig6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T21:57:32.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskItemDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\TaskItemDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\TaskItemDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T11:10:30.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Admincontroller.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\Admincontroller.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\Admincontroller.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\Admincontroller.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\Admincontroller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T13:09:29.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MeetingsController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\MeetingsController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\MeetingsController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\MeetingsController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\MeetingsController.cs",
+              "ViewState": "AgIAAKMCAAAAAAAAAAAAAK8CAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:23:07.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20260123093932_mig4.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123093932_mig4.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20260123093932_mig4.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123093932_mig4.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20260123093932_mig4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T09:39:32.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SwaggerFileUploadFilter.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\SwaggerFileUploadFilter.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\SwaggerFileUploadFilter.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\SwaggerFileUploadFilter.cs",
+              "RelativeToolTip": "GestionProjet\\SwaggerFileUploadFilter.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:49:11.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20260123075909_mig3.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123075909_mig3.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20260123075909_mig3.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20260123075909_mig3.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20260123075909_mig3.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T07:59:09.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Program.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Program.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Program.cs",
+              "RelativeToolTip": "GestionProjet\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T10:45:18.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20251223114922_mig1.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251223114922_mig1.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251223114922_mig1.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251223114922_mig1.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251223114922_mig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:49:22.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Meeting.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Meeting.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Meeting.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\Meeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:15:23.126Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
+              "Title": "MeetingDecisionDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\MeetingDecisionDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\MeetingDecisionDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\MeetingDecisionDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\MeetingDecisionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:01:15.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MeetingCreateDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\MeetingCreateDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\MeetingCreateDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\MeetingCreateDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\MeetingCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T11:54:17.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251223121106_mig2.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251223121106_mig2.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251223121106_mig2.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251223121106_mig2.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251223121106_mig2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T12:11:06.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MeetingDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\MeetingDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\MeetingDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\MeetingDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\MeetingDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBMAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:17:57.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CleanupService.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\CleanupService.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\CleanupService.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\CleanupService.cs",
+              "RelativeToolTip": "GestionProjet\\CleanupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:47:16.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20251222125305_test31.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222125305_test31.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251222125305_test31.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222125305_test31.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251222125305_test31.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T12:53:05.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
               "Title": "Comment.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Comment.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Entities\\Comment.cs",
@@ -545,7 +607,318 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 56,
+              "Title": "20251222114534_init1.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222114534_init1.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251222114534_init1.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222114534_init1.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251222114534_init1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:45:34.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20251222114325_init.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222114325_init.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251222114325_init.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251222114325_init.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251222114325_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T11:43:25.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\RegisterDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\RegisterDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T10:42:59.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Notification.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Notification.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Notification.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\Notification.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:32:27.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Hubs\\ChatHub.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "GestionProjet\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:47:32.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomUserIdProvider.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\CustomUserIdProvider.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\CustomUserIdProvider.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\CustomUserIdProvider.cs",
+              "RelativeToolTip": "GestionProjet\\CustomUserIdProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:02:01.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotificationHub.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Hubs\\NotificationHub.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Hubs\\NotificationHub.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Hubs\\NotificationHub.cs",
+              "RelativeToolTip": "GestionProjet\\Hubs\\NotificationHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:43:46.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MeetingDecision.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\MeetingDecision.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\MeetingDecision.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\MeetingDecision.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\MeetingDecision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:16:44.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MeetingAttendee.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\MeetingAttendee.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\MeetingAttendee.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\MeetingAttendee.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\MeetingAttendee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:16:07.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251127125600_test18.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251127125600_test18.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251127125600_test18.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251127125600_test18.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251127125600_test18.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:56:00.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\appsettings.json",
+              "RelativeDocumentMoniker": "GestionProjet\\appsettings.json",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\appsettings.json",
+              "RelativeToolTip": "GestionProjet\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-14T10:28:31.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251127120547_test19.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251127120547_test19.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20251127120547_test19.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20251127120547_test19.cs",
+              "RelativeToolTip": "GestionProjet\\Migrations\\20251127120547_test19.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:05:47.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Project.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Project.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Project.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\Project.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T10:07:32.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\User.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\User.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T10:06:40.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\TaskItem.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T10:08:55.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DecisionDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\DecisionDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\DecisionDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\DecisionDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\DecisionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:18:44.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TaskItemDetailsDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDetailsDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\TaskItemDetailsDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\TaskItemDetailsDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\TaskItemDetailsDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T10:01:00.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateTaskItemDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UpdateTaskItemDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\UpdateTaskItemDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UpdateTaskItemDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\UpdateTaskItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:27:35.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\UserDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UserDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T11:13:23.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\ChatMessage.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\ChatMessage.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T12:00:02.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MessagesController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\MessagesController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\MessagesController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\MessagesController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\MessagesController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwBoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:42:47.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Message.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Entities\\Message.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\Message.cs",
+              "RelativeToolTip": "GestionProjet\\Entities\\Message.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:38:33.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ChatMessagesController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\ChatMessagesController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\ChatMessagesController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\ChatMessagesController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\ChatMessagesController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA5wDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T12:56:06.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DelayReasonDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\DelayReasonDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\DelayReasonDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\DelayReasonDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\DelayReasonDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:06:15.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CreateTaskItemDto.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateTaskItemDto.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Dto\\CreateTaskItemDto.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateTaskItemDto.cs",
+              "RelativeToolTip": "GestionProjet\\Dto\\CreateTaskItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T11:11:09.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\NotificationsController.cs",
+              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "GestionProjet\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAHUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T12:21:55.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
               "Title": "BoardColumn.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Entities\\BoardColumn.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Entities\\BoardColumn.cs",
@@ -557,31 +930,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "20250804185458_init10.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250804185458_init10.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250804185458_init10.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250804185458_init10.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250804185458_init10.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-04T18:54:59.844Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "20250820115800_test3.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250820115800_test3.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250820115800_test3.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250820115800_test3.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250820115800_test3.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-20T11:58:01.162Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 47,
               "Title": "NotificationDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\NotificationDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\NotificationDto.cs",
@@ -593,79 +942,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "20250819092744_test1.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250819092744_test1.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250819092744_test1.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250819092744_test1.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250819092744_test1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T09:27:44.86Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "20250819094353_test.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250819094353_test.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250819094353_test.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250819094353_test.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250819094353_test.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T09:43:53.736Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "20250819090711_init11.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250819090711_init11.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250819090711_init11.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250819090711_init11.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250819090711_init11.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-19T09:07:11.824Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\UsersController.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "GestionProjet\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAAFAAAAAAAAAAAIBQwHcAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-17T13:02:44.177Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "UserDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UserDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\UserDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\UserDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\UserDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T11:13:23.013Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\RegisterDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\RegisterDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\RegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T10:42:59.536Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 48,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\LoginDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\LoginDto.cs",
@@ -677,43 +954,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\AuthController.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "GestionProjet\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAiwEgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T11:06:29.4Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "20250725163524_init9.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250725163524_init9.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250725163524_init9.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250725163524_init9.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250725163524_init9.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-25T16:35:25.938Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "20250725101044_init8.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250725101044_init8.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250725101044_init8.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250725101044_init8.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250725101044_init8.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-25T10:10:44.476Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 50,
               "Title": "CreateCommentDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateCommentDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\CreateCommentDto.cs",
@@ -725,7 +966,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 49,
               "Title": "CommentsController.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\CommentsController.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Controllers\\CommentsController.cs",
@@ -737,43 +978,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "CommentDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CommentDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\CommentDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CommentDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\CommentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T11:11:49.629Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "20250723112752_init7.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250723112752_init7.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250723112752_init7.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250723112752_init7.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250723112752_init7.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-23T11:27:52.235Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 51,
-              "Title": "20250723101119_init6.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250723101119_init6.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250723101119_init6.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250723101119_init6.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250723101119_init6.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-23T10:11:19.388Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
               "Title": "AttachmentsController.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\AttachmentsController.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Controllers\\AttachmentsController.cs",
@@ -785,79 +990,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "ProjectsController.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\ProjectsController.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Controllers\\ProjectsController.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\ProjectsController.cs",
-              "RelativeToolTip": "GestionProjet\\Controllers\\ProjectsController.cs",
-              "ViewState": "AgIAAFsAAAAAAAAAAIBQwDYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-17T13:01:36.233Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "20250723081326_init5.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250723081326_init5.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250723081326_init5.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250723081326_init5.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250723081326_init5.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-23T08:13:27.633Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "20250721100028_init4.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250721100028_init4.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250721100028_init4.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250721100028_init4.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250721100028_init4.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-21T10:00:28.637Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "20250719135002_init3.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250719135002_init3.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250719135002_init3.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250719135002_init3.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250719135002_init3.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-19T13:50:02.181Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "20250719133945_init2.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250719133945_init2.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250719133945_init2.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250719133945_init2.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250719133945_init2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-19T13:39:45.649Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "20250719090543_init1.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250719090543_init1.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250719090543_init1.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250719090543_init1.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250719090543_init1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-19T09:05:44.375Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 53,
               "Title": "BoardColumnDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\BoardColumnDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\BoardColumnDto.cs",
@@ -869,7 +1002,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 52,
               "Title": "BoardColumnsController.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Controllers\\BoardColumnsController.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Controllers\\BoardColumnsController.cs",
@@ -881,7 +1014,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 54,
               "Title": "CreateProjectDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateProjectDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\CreateProjectDto.cs",
@@ -893,19 +1026,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "20250717125213_init.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250717125213_init.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Migrations\\20250717125213_init.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Migrations\\20250717125213_init.cs",
-              "RelativeToolTip": "GestionProjet\\Migrations\\20250717125213_init.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-17T12:52:14.175Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 55,
               "Title": "CreateBoardColumnDto.cs",
               "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\CreateBoardColumnDto.cs",
               "RelativeDocumentMoniker": "GestionProjet\\Dto\\CreateBoardColumnDto.cs",
@@ -914,18 +1035,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-14T11:09:47.518Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "ProjectDto.cs",
-              "DocumentMoniker": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\ProjectDto.cs",
-              "RelativeDocumentMoniker": "GestionProjet\\Dto\\ProjectDto.cs",
-              "ToolTip": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\Dto\\ProjectDto.cs",
-              "RelativeToolTip": "GestionProjet\\Dto\\ProjectDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-14T11:08:14.509Z"
             }
           ]
         }

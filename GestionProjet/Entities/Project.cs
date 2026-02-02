@@ -13,6 +13,7 @@
         public ICollection<BoardColumn> Columns { get; set; }
         public ICollection<Notification> Notifications { get; set; }
         public ICollection<TaskItem> Tasks { get; set; }
+        public ICollection<Meeting> Meetings { get; set; }
 
 
     }

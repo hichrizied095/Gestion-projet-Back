@@ -1,6 +1,5 @@
 ﻿using GestionProjet.Dto;
 using GestionProjet.Entities;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
@@ -26,37 +25,75 @@ namespace GestionProjet.Controllers
         [HttpPost("register")]
         public IActionResult Register(RegisterDto dto)
         {
-            if (_context.Users.Any(u => u.Username == dto.Username.ToLower()))
+            string username = dto.Username.ToLower();
+
+            if (_context.Users.Any(u => u.Username == username))
                 return BadRequest("Nom d'utilisateur déjà utilisé");
 
             CreatePasswordHash(dto.Password, out byte[] hash, out byte[] salt);
 
             var user = new User
             {
-                Username = dto.Username.ToLower(),
+                Username = username,
                 PasswordHash = hash,
                 PasswordSalt = salt,
-                Role = "Member"
+                Role = dto.Role, // ← Utilisez le rôle envoyé depuis le frontend
+                IsApproved = false  // Nouveaux comptes NON APPROUVÉS
             };
 
             _context.Users.Add(user);
             _context.SaveChanges();
 
-            return Ok("Inscription réussie");
+            return Ok("Inscription réussie. En attente d’approbation par l'administrateur.");
+        }
+        [HttpPost("change-password")]
+        public async Task<IActionResult> ChangePassword([FromBody] ChangePasswordDto dto)
+        {
+            try
+            {
+                var user = await _context.Users.FindAsync(dto.UserId);
+                if (user == null)
+                    return NotFound(new { error = "Utilisateur introuvable" });
+
+                // Vérifier le mot de passe actuel
+                if (!VerifyPasswordHash(dto.CurrentPassword, user.PasswordHash, user.PasswordSalt))
+                    return BadRequest(new { error = "Mot de passe actuel incorrect" });
+
+                // Créer le nouveau hash
+                CreatePasswordHash(dto.NewPassword, out byte[] passwordHash, out byte[] passwordSalt);
+                user.PasswordHash = passwordHash;
+                user.PasswordSalt = passwordSalt;
+
+                await _context.SaveChangesAsync();
+
+                return Ok(new { message = "Mot de passe changé avec succès" });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { error = "Erreur lors du changement de mot de passe", details = ex.Message });
+            }
         }
 
         [HttpPost("login")]
         public IActionResult Login(LoginDto dto)
         {
-            var user = _context.Users.FirstOrDefault(u => u.Username == dto.Username.ToLower());
-            if (user == null || !VerifyPasswordHash(dto.Password, user.PasswordHash, user.PasswordSalt))
+            string username = dto.Username.ToLower();
+
+            var user = _context.Users.FirstOrDefault(u => u.Username == username);
+
+            if (user == null)
                 return Unauthorized("Nom d'utilisateur ou mot de passe invalide");
+
+            if (!VerifyPasswordHash(dto.Password, user.PasswordHash, user.PasswordSalt))
+                return Unauthorized("Nom d'utilisateur ou mot de passe invalide");
+
+            // 🔥 AJOUT : Blocage si le compte n'est pas encore approuvé
+            if (!user.IsApproved)
+                return Unauthorized("Votre compte n'est pas encore approuvé par l'administrateur.");
 
             string token = CreateToken(user);
             return Ok(new { token });
         }
-
-        // ========== Méthodes privées ==========
 
         private void CreatePasswordHash(string password, out byte[] hash, out byte[] salt)
         {
@@ -65,9 +102,9 @@ namespace GestionProjet.Controllers
             hash = hmac.ComputeHash(Encoding.UTF8.GetBytes(password));
         }
 
-        private bool VerifyPasswordHash(string password, byte[] hash, byte[] salt)
+        private bool VerifyPasswordHash(string password, byte[] hash, byte[] storedSalt)
         {
-            using var hmac = new HMACSHA512(salt);
+            using var hmac = new HMACSHA512(storedSalt);
             var computedHash = hmac.ComputeHash(Encoding.UTF8.GetBytes(password));
             return computedHash.SequenceEqual(hash);
         }
@@ -82,7 +119,7 @@ namespace GestionProjet.Controllers
             };
 
             var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_config["Jwt:Key"]));
-            var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha512Signature);
+            var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha256Signature);
 
             var token = new JwtSecurityToken(
                 issuer: _config["Jwt:Issuer"],

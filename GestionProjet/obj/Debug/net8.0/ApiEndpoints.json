@@ -1,5 +1,209 @@
 [
   {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetRecentActivities",
+    "RelativePath": "api/Admin/activities/recent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetDashboardStats",
+    "RelativePath": "api/Admin/dashboard/stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetAllMeetings",
+    "RelativePath": "api/Admin/meetings/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.MeetingDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetAllProjects",
+    "RelativePath": "api/Admin/projects/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetProjectStats",
+    "RelativePath": "api/Admin/projects/stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limit",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetAllTasks",
+    "RelativePath": "api/Admin/tasks/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetMonthlyTaskStats",
+    "RelativePath": "api/Admin/tasks/monthly-stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "months",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetOverdueTasks",
+    "RelativePath": "api/Admin/tasks/overdue",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetRecentTasks",
+    "RelativePath": "api/Admin/tasks/recent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AdminController",
+    "Method": "GetPendingUsers",
+    "RelativePath": "api/Admin/users/pending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.UserDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "GestionProjet.Controllers.AttachmentsController",
     "Method": "GetAttachments",
     "RelativePath": "api/Attachments",
@@ -103,6 +307,22 @@
       {
         "Name": "id",
         "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.AuthController",
+    "Method": "ChangePassword",
+    "RelativePath": "api/Auth/change-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "GestionProjet.Dto.ChangePasswordDto",
         "IsRequired": true
       }
     ],
@@ -276,6 +496,146 @@
     ]
   },
   {
+    "ContainingType": "GestionProjet.Controllers.ChatMessagesController",
+    "Method": "GetChatMessages",
+    "RelativePath": "api/ChatMessages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Entities.ChatMessage, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ChatMessagesController",
+    "Method": "PostChatMessage",
+    "RelativePath": "api/ChatMessages",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "chatMessage",
+        "Type": "GestionProjet.Entities.ChatMessage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "GestionProjet.Entities.ChatMessage",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ChatMessagesController",
+    "Method": "GetChatMessage",
+    "RelativePath": "api/ChatMessages/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "GestionProjet.Entities.ChatMessage",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ChatMessagesController",
+    "Method": "PutChatMessage",
+    "RelativePath": "api/ChatMessages/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "chatMessage",
+        "Type": "GestionProjet.Entities.ChatMessage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ChatMessagesController",
+    "Method": "DeleteChatMessage",
+    "RelativePath": "api/ChatMessages/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ChatMessagesController",
+    "Method": "GetHistory",
+    "RelativePath": "api/ChatMessages/history/{userId}/{otherUserId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "otherUserId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Entities.ChatMessage, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "GestionProjet.Controllers.CommentsController",
     "Method": "GetComments",
     "RelativePath": "api/Comments",
@@ -391,6 +751,208 @@
     "ReturnTypes": [
       {
         "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.CommentDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "Create",
+    "RelativePath": "api/Meetings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "GestionProjet.Dto.MeetingCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "GetMeetings",
+    "RelativePath": "api/Meetings",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.MeetingDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "GetById",
+    "RelativePath": "api/Meetings/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "Update",
+    "RelativePath": "api/Meetings/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "GestionProjet.Dto.MeetingCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "Delete",
+    "RelativePath": "api/Meetings/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "GetMeetingsByProject",
+    "RelativePath": "api/Meetings/by-project/{projectId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "projectId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.MeetingDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "GetPastMeetings",
+    "RelativePath": "api/Meetings/past",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.MeetingDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MeetingsController",
+    "Method": "GetStatistics",
+    "RelativePath": "api/Meetings/statistics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MessagesController",
+    "Method": "SendMessage",
+    "RelativePath": "api/Messages",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "message",
+        "Type": "GestionProjet.Entities.Message",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "GestionProjet.Entities.Message",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.MessagesController",
+    "Method": "GetConversation",
+    "RelativePath": "api/Messages/{userId}/with/{otherUserId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "otherUserId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Entities.Message, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -561,7 +1123,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Entities.Project, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.ProjectDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -637,8 +1199,8 @@
         "IsRequired": true
       },
       {
-        "Name": "project",
-        "Type": "GestionProjet.Entities.Project",
+        "Name": "dto",
+        "Type": "GestionProjet.Dto.CreateProjectDto",
         "IsRequired": true
       }
     ],
@@ -661,6 +1223,120 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "GestionProjet.Controllers.ProjectsController",
+    "Method": "GetProjectWithStats",
+    "RelativePath": "api/Projects/{id}/with-stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ProjectsController",
+    "Method": "GetProjectsByUser",
+    "RelativePath": "api/Projects/by-user/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.ProjectDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ProjectsController",
+    "Method": "GetRecentProjects",
+    "RelativePath": "api/Projects/recent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.ProjectDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ProjectsController",
+    "Method": "SearchProjects",
+    "RelativePath": "api/Projects/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.ProjectDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ProjectsController",
+    "Method": "GetStatistics",
+    "RelativePath": "api/Projects/statistics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.ProjectsController",
+    "Method": "Test",
+    "RelativePath": "api/Projects/test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
     "Method": "GetTasks",
     "RelativePath": "api/TaskItems",
@@ -670,7 +1346,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Entities.TaskItem, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -682,7 +1358,7 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "PostTaskItem",
+    "Method": "CreateTask",
     "RelativePath": "api/TaskItems",
     "HttpMethod": "POST",
     "IsController": true,
@@ -734,7 +1410,7 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "PutTaskItem",
+    "Method": "UpdateTask",
     "RelativePath": "api/TaskItems/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
@@ -755,7 +1431,7 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "DeleteTaskItem",
+    "Method": "DeleteTask",
     "RelativePath": "api/TaskItems/{id}",
     "HttpMethod": "DELETE",
     "IsController": true,
@@ -771,28 +1447,7 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "SaveDelayReason",
-    "RelativePath": "api/TaskItems/{id}/delay-reason",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
-        "Type": "System.Int32",
-        "IsRequired": true
-      },
-      {
-        "Name": "dto",
-        "Type": "GestionProjet.Dto.DelayReasonDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "GetTaskWithDetails",
+    "Method": "GetTaskDetails",
     "RelativePath": "api/TaskItems/{id}/details",
     "HttpMethod": "GET",
     "IsController": true,
@@ -839,8 +1494,8 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "AssignTask",
-    "RelativePath": "api/TaskItems/assign-task",
+    "Method": "SaveDelayReason",
+    "RelativePath": "api/TaskItems/{taskId}/delay-reason",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -848,72 +1503,31 @@
       {
         "Name": "taskId",
         "Type": "System.Int32",
-        "IsRequired": false
+        "IsRequired": true
       },
       {
-        "Name": "userId",
-        "Type": "System.Int32",
-        "IsRequired": false
+        "Name": "dto",
+        "Type": "GestionProjet.Dto.DelayReasonDto",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "GetTasksAssignedToUser",
-    "RelativePath": "api/TaskItems/assigned-to/{userId}",
-    "HttpMethod": "GET",
+    "Method": "DeleteAttachment",
+    "RelativePath": "api/TaskItems/attachment/{attachmentId}",
+    "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "userId",
+        "Name": "attachmentId",
         "Type": "System.Int32",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "GetTasksForUserInProject",
-    "RelativePath": "api/TaskItems/assigned-to/{userId}/project/{projectId}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "userId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      },
-      {
-        "Name": "projectId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
@@ -943,7 +1557,33 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "GetTasksByUsername",
+    "Method": "GetTasksByProject",
+    "RelativePath": "api/TaskItems/by-project/{projectId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "projectId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.TaskItemsController",
+    "Method": "GetTasksByUser",
     "RelativePath": "api/TaskItems/by-user/{username}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -969,8 +1609,24 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "GetParticipantsInProject",
-    "RelativePath": "api/TaskItems/participants/project/{projectId}",
+    "Method": "DownloadFile",
+    "RelativePath": "api/TaskItems/download/{taskId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "taskId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.TaskItemsController",
+    "Method": "GetTasksGroupedByUser",
+    "RelativePath": "api/TaskItems/project/{projectId}/grouped-by-user",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -995,47 +1651,15 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "GetTasksGroupedByUserInProject",
-    "RelativePath": "api/TaskItems/project/{projectId}/grouped-by-user",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "projectId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "GestionProjet.Controllers.TaskItemsController",
-    "Method": "TestNotif",
-    "RelativePath": "api/TaskItems/test-notif/{userId}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "userId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "GestionProjet.Controllers.UsersController",
-    "Method": "GetUsers",
-    "RelativePath": "api/Users",
+    "Method": "GetTasksWithAssignedUsers",
+    "RelativePath": "api/TaskItems/with-assigned-users",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Entities.User, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.TaskItemDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1047,21 +1671,15 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.UsersController",
-    "Method": "PostUser",
+    "Method": "GetUsers",
     "RelativePath": "api/Users",
-    "HttpMethod": "POST",
+    "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [
-      {
-        "Name": "user",
-        "Type": "GestionProjet.Entities.User",
-        "IsRequired": true
-      }
-    ],
+    "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "GestionProjet.Entities.User",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GestionProjet.Dto.UserDto, GestionProjet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1087,7 +1705,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "GestionProjet.Entities.User",
+        "Type": "GestionProjet.Dto.UserDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1136,15 +1754,31 @@
   },
   {
     "ContainingType": "GestionProjet.Controllers.UsersController",
-    "Method": "Register",
-    "RelativePath": "api/Users/register",
-    "HttpMethod": "POST",
+    "Method": "ApproveUser",
+    "RelativePath": "api/Users/approve/{id}",
+    "HttpMethod": "PUT",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "dto",
-        "Type": "GestionProjet.Dto.RegisterDto",
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProjet.Controllers.UsersController",
+    "Method": "RejectUser",
+    "RelativePath": "api/Users/reject/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
         "IsRequired": true
       }
     ],

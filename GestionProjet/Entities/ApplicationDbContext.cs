@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System;
+using GestionProjet.Entities;
 
 namespace GestionProjet.Entities
 {
@@ -17,7 +18,12 @@ namespace GestionProjet.Entities
         public DbSet<Comment> Comments { get; set; }
         public DbSet<Attachment> Attachments { get; set; }
         public DbSet<Notification> Notifications { get; set; }
-
+        public DbSet<Message> Messages { get; set; }
+        public DbSet<ChatMessage> ChatMessages { get; set; }
+        public DbSet<Meeting> Meetings { get; set; }
+        public DbSet<MeetingAttendee> MeetingAttendees { get; set; }
+        public DbSet<MeetingDecision> MeetingDecisions { get; set; }
+        public DbSet<GestionProjet.Entities.Message> Message { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -83,6 +89,53 @@ namespace GestionProjet.Entities
                 .WithMany(t => t.Notifications)
                 .HasForeignKey(n => n.TaskItemId)
                 .OnDelete(DeleteBehavior.NoAction);
+
+            modelBuilder.Entity<Message>()
+                .HasOne(m => m.Sender)
+                .WithMany()
+                .HasForeignKey(m => m.SenderId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<Message>()
+                .HasOne(m => m.Receiver)
+                .WithMany()
+                .HasForeignKey(m => m.ReceiverId)
+                .OnDelete(DeleteBehavior.Restrict);
+            // Meeting -> Project  (NO CASCADE)
+            modelBuilder.Entity<Meeting>()
+              .HasOne(m => m.Project)
+              .WithMany(p => p.Meetings)
+              .HasForeignKey(m => m.ProjectId)
+              .OnDelete(DeleteBehavior.Cascade);
+
+            // MeetingAttendee -> Meeting (CASCADE DELETE)
+            modelBuilder.Entity<MeetingAttendee>()
+                .HasOne(ma => ma.Meeting)
+                .WithMany(m => m.Attendees)
+                .HasForeignKey(ma => ma.MeetingId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            // MeetingAttendee -> User (NO ACTION)
+            modelBuilder.Entity<MeetingAttendee>()
+                .HasOne(ma => ma.User)
+                .WithMany()
+                .HasForeignKey(ma => ma.UserId)
+                .OnDelete(DeleteBehavior.NoAction);
+
+            // MeetingDecision -> Meeting (CASCADE DELETE)
+            modelBuilder.Entity<MeetingDecision>()
+                .HasOne(md => md.Meeting)
+                .WithMany(m => m.Decisions)
+                .HasForeignKey(md => md.MeetingId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            // MeetingDecision -> TaskItem (NO ACTION)
+            modelBuilder.Entity<MeetingDecision>()
+                .HasOne(md => md.TaskItem)
+                .WithMany()
+                .HasForeignKey(md => md.TaskItemId)
+                .OnDelete(DeleteBehavior.NoAction);
+
         }
     }
 }

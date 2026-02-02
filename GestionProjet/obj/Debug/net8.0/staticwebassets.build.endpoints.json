@@ -3,8 +3,8 @@
   "ManifestType": "Build",
   "Endpoints": [
     {
-      "Route": "uploads/2ddfbf07-fff3-466b-854c-ead30314ba66_demande-stage Pyatigorsk-pour-Tunisie zeineb.7ehi5imrmu.docx",
-      "AssetFile": "uploads/2ddfbf07-fff3-466b-854c-ead30314ba66_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
+      "Route": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.0komhqe3su.pdf",
+      "AssetFile": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -17,39 +17,39 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "75976"
+          "Value": "1032121"
         },
         {
           "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          "Value": "application/pdf"
         },
         {
           "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
+          "Value": "\"0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 09:03:39 GMT"
+          "Value": "Fri, 23 Jan 2026 22:22:08 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "7ehi5imrmu"
+          "Value": "0komhqe3su"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
+          "Value": "sha256-0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ="
         },
         {
           "Name": "label",
-          "Value": "uploads/2ddfbf07-fff3-466b-854c-ead30314ba66_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx"
+          "Value": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf"
         }
       ]
     },
     {
-      "Route": "uploads/2ddfbf07-fff3-466b-854c-ead30314ba66_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "AssetFile": "uploads/2ddfbf07-fff3-466b-854c-ead30314ba66_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
+      "Route": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
+      "AssetFile": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -62,517 +62,25 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "75976"
+          "Value": "1032121"
         },
         {
           "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          "Value": "application/pdf"
         },
         {
           "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
+          "Value": "\"0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 09:03:39 GMT"
+          "Value": "Fri, 23 Jan 2026 22:22:08 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/3dcb41f6-9ec2-4809-969c-46486f61c046_demande-stage Pyatigorsk-pour-Tunisie zeineb.7ehi5imrmu.docx",
-      "AssetFile": "uploads/3dcb41f6-9ec2-4809-969c-46486f61c046_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 25 Jul 2025 09:36:15 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7ehi5imrmu"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/3dcb41f6-9ec2-4809-969c-46486f61c046_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/3dcb41f6-9ec2-4809-969c-46486f61c046_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "AssetFile": "uploads/3dcb41f6-9ec2-4809-969c-46486f61c046_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 25 Jul 2025 09:36:15 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/c803819b-c18c-435c-a41f-41ae93885203_demande-stage Pyatigorsk-pour-Tunisie zeineb.7ehi5imrmu.docx",
-      "AssetFile": "uploads/c803819b-c18c-435c-a41f-41ae93885203_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 24 Jul 2025 07:27:25 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7ehi5imrmu"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/c803819b-c18c-435c-a41f-41ae93885203_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/c803819b-c18c-435c-a41f-41ae93885203_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "AssetFile": "uploads/c803819b-c18c-435c-a41f-41ae93885203_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Thu, 24 Jul 2025 07:27:25 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/d403e7a8-2e45-4a5b-b303-9dea6165eb4f_demande-stage Pyatigorsk-pour-Tunisie zeineb.7ehi5imrmu.docx",
-      "AssetFile": "uploads/d403e7a8-2e45-4a5b-b303-9dea6165eb4f_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 25 Jul 2025 09:53:59 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7ehi5imrmu"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/d403e7a8-2e45-4a5b-b303-9dea6165eb4f_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/d403e7a8-2e45-4a5b-b303-9dea6165eb4f_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "AssetFile": "uploads/d403e7a8-2e45-4a5b-b303-9dea6165eb4f_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 25 Jul 2025 09:53:59 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/d75c39db-70f9-4705-b57e-ec7dd33d3d6c_statistiques-question-5.csv",
-      "AssetFile": "uploads/d75c39db-70f9-4705-b57e-ec7dd33d3d6c_statistiques-question-5.csv",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "209"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/csv"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"UV2vdtTL2qxxs9zKhaPLus1GaD3APzwS35jsddmu5F0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 10:51:40 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-UV2vdtTL2qxxs9zKhaPLus1GaD3APzwS35jsddmu5F0="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/d75c39db-70f9-4705-b57e-ec7dd33d3d6c_statistiques-question-5.tpfzvhsozq.csv",
-      "AssetFile": "uploads/d75c39db-70f9-4705-b57e-ec7dd33d3d6c_statistiques-question-5.csv",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "209"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/csv"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"UV2vdtTL2qxxs9zKhaPLus1GaD3APzwS35jsddmu5F0=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 10:51:40 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "tpfzvhsozq"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-UV2vdtTL2qxxs9zKhaPLus1GaD3APzwS35jsddmu5F0="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/d75c39db-70f9-4705-b57e-ec7dd33d3d6c_statistiques-question-5.csv"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/dd343db7-6f1c-4992-9a13-87bafc4ebf5b_demande-stage Pyatigorsk-pour-Tunisie zeineb.7ehi5imrmu.docx",
-      "AssetFile": "uploads/dd343db7-6f1c-4992-9a13-87bafc4ebf5b_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 09:10:22 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7ehi5imrmu"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/dd343db7-6f1c-4992-9a13-87bafc4ebf5b_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/dd343db7-6f1c-4992-9a13-87bafc4ebf5b_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "AssetFile": "uploads/dd343db7-6f1c-4992-9a13-87bafc4ebf5b_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 09:10:22 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/ee6816e8-2ea3-41c5-ab4e-1e85b5903037_demande-stage Pyatigorsk-pour-Tunisie zeineb.7ehi5imrmu.docx",
-      "AssetFile": "uploads/ee6816e8-2ea3-41c5-ab4e-1e85b5903037_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 08:23:39 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "7ehi5imrmu"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/ee6816e8-2ea3-41c5-ab4e-1e85b5903037_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx"
-        }
-      ]
-    },
-    {
-      "Route": "uploads/ee6816e8-2ea3-41c5-ab4e-1e85b5903037_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "AssetFile": "uploads/ee6816e8-2ea3-41c5-ab4e-1e85b5903037_demande-stage Pyatigorsk-pour-Tunisie zeineb.docx",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "75976"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Wed, 23 Jul 2025 08:23:39 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-cQqZsN5u0yeIE2zTLTQKmNY6Qas7VQpwkhxZgfPd3is="
+          "Value": "sha256-0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ="
         }
       ]
     }
