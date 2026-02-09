@@ -5,6 +5,7 @@
         public int Id { get; set; }
         public string Title { get; set; }
         public string? Description { get; set; }
+        public int Percentage { get; set; } = 0;
         public int ColumnId { get; set; }
         public bool IsCompleted { get; set; }
         public DateTime StartDate { get; set; }

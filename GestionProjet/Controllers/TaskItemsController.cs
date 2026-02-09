@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.EntityFrameworkCore;
+using System.Linq;
 using System.Security.Claims;
 
 namespace GestionProjet.Controllers
@@ -62,6 +63,7 @@ namespace GestionProjet.Controllers
                         Id = t.Id,
                         Title = t.Title,
                         Description = t.Description,
+                        Percentage = t.Percentage,
                         ColumnId = t.ColumnId,
                         IsCompleted = t.IsCompleted,
                         StartDate = t.StartDate,
@@ -243,6 +245,7 @@ namespace GestionProjet.Controllers
                         Id = t.Id,
                         Title = t.Title,
                         Description = t.Description,
+                        Percentage = t.Percentage,
                         ColumnId = t.ColumnId,
                         IsCompleted = t.IsCompleted,
                         StartDate = t.StartDate,
@@ -284,6 +287,7 @@ namespace GestionProjet.Controllers
                         Id = t.Id,
                         Title = t.Title,
                         Description = t.Description,
+                        Percentage = t.Percentage,
                         ColumnId = t.ColumnId,
                         IsCompleted = t.IsCompleted,
                         StartDate = t.StartDate,
@@ -329,6 +333,7 @@ namespace GestionProjet.Controllers
                         Id = t.Id,
                         Title = t.Title,
                         Description = t.Description,
+                        Percentage = t.Percentage,
                         ColumnId = t.ColumnId,
                         IsCompleted = t.IsCompleted,
                         StartDate = t.StartDate,
@@ -384,6 +389,7 @@ namespace GestionProjet.Controllers
                             Id = t.Id,
                             Title = t.Title,
                             Description = t.Description,
+                            Percentage = t.Percentage,
                             ColumnId = t.ColumnId,
                             IsCompleted = t.IsCompleted,
                             StartDate = t.StartDate,
@@ -426,6 +432,7 @@ namespace GestionProjet.Controllers
                         Id = t.Id,
                         Title = t.Title,
                         Description = t.Description,
+                        Percentage = t.Percentage,
                         ColumnId = t.ColumnId,
                         IsCompleted = t.IsCompleted,
                         StartDate = t.StartDate,
@@ -494,6 +501,7 @@ namespace GestionProjet.Controllers
                 {
                     Title = dto.Title,
                     Description = dto.Description,
+                    Percentage = dto.Percentage,
                     ColumnId = dto.ColumnId,
                     StartDate = dto.StartDate,
                     DueDate = dto.DueDate,
@@ -621,6 +629,7 @@ namespace GestionProjet.Controllers
                 // Mise à jour des champs
                 task.Title = dto.Title;
                 task.Description = dto.Description;
+                task.Percentage = dto.Percentage;
                 task.IsCompleted = dto.IsCompleted;
                 task.StartDate = dto.StartDate;
                 task.DueDate = dto.DueDate;
@@ -982,6 +991,91 @@ namespace GestionProjet.Controllers
             }
         }
 
+        [HttpGet("calendar/{userId}")]
+        public async Task<ActionResult<IEnumerable<object>>> GetCalendarTasks(int userId)
+        {
+            try
+            {
+                var user = await _context.Users.FindAsync(userId);
+                if (user == null)
+                {
+                    return NotFound(new { error = "Utilisateur introuvable" });
+                }
+
+                IQueryable<TaskItem> tasksQuery;
+
+                switch (user.Role)
+                {
+                    case "Admin":
+                        // Admin voit TOUTES les tâches
+                        tasksQuery = _context.Tasks;
+                        Console.WriteLine($"👑 Admin {user.Username} - Toutes les tâches");
+                        break;
+
+                    case "Manager":
+                        // Manager voit:
+                        // 1. Tâches des projets qu'il a créés
+                        // 2. Tâches assignées à lui
+                        var managerProjectIds = await _context.Projects
+                            .Where(p => p.OwnerId == userId)
+                            .Select(p => p.Id)
+                            .ToListAsync();
+
+                        Console.WriteLine($"👔 Manager {user.Username} - Projets: [{string.Join(", ", managerProjectIds)}]");
+
+                        // ✅ CORRECTION: Vérifier que ProjectId n'est pas null avant de comparer
+                        tasksQuery = _context.Tasks
+                            .Where(t =>
+                                (t.ProjectId.HasValue && managerProjectIds.Contains(t.ProjectId.Value)) || // Projets qu'il gère
+                                t.AssignedUserId == userId                                                  // Tâches assignées à lui
+                            );
+                        break;
+
+                    case "Member":
+                    default:
+                        // Member voit uniquement ses tâches assignées
+                        tasksQuery = _context.Tasks
+                            .Where(t => t.AssignedUserId == userId);
+                        Console.WriteLine($"👤 Member {user.Username} - Tâches assignées");
+                        break;
+                }
+
+                var tasks = await tasksQuery
+                    .Include(t => t.AssignedUser)
+                    .Include(t => t.Project)
+                    .Select(t => new
+                    {
+                        t.Id,
+                        t.Title,
+                        t.Description,
+                        t.StartDate,
+                        t.DueDate,
+                        t.IsCompleted,
+                        t.AssignedUserId,
+                        AssignedUserName = t.AssignedUser != null ? t.AssignedUser.Username : null,
+                        t.ProjectId,
+                        ProjectTitle = t.Project != null ? t.Project.Title : null
+                    })
+                    .ToListAsync();
+
+                Console.WriteLine($"✅ Calendrier - {tasks.Count} tâche(s) retournée(s) pour {user.Username}");
+
+                // Debug: afficher les tâches
+                foreach (var task in tasks)
+                {
+                    Console.WriteLine($"   - [{task.Id}] {task.Title} | Projet: {task.ProjectTitle} | Assigné à: {task.AssignedUserName}");
+                }
+
+                return Ok(tasks);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"❌ Erreur GetCalendarTasks: {ex.Message}");
+                Console.WriteLine($"   Stack: {ex.StackTrace}");
+                return StatusCode(500, new { error = "Erreur serveur", details = ex.Message });
+            }
+        }
+
         // ==========================================
         // MÉTHODES UTILITAIRES PRIVÉES
         // ==========================================
@@ -992,178 +1086,3 @@ namespace GestionProjet.Controllers
         }
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

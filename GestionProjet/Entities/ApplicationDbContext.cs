@@ -33,6 +33,10 @@ namespace GestionProjet.Entities
             modelBuilder.Entity<User>()
                 .HasIndex(u => u.Username)
                 .IsUnique();
+            modelBuilder.Entity<User>()
+               .HasIndex(u => u.Email)
+               .IsUnique()
+               .HasFilter("[Email] IS NOT NULL");
 
             // One-to-many: User → Projects
             modelBuilder.Entity<Project>()

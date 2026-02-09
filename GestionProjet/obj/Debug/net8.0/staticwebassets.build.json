@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "gAtm0bSyLWWF8ZuhPRBZegMwbgnMNW0GnWNZwlB3RpY=",
+  "Hash": "FHzjyZNV/RdJu50MD15uCf0+P2NNdXO1wp4dJ70q18c=",
   "Source": "GestionProjet",
   "BasePath": "_content/GestionProjet",
   "Mode": "Default",
@@ -15,111 +15,6 @@
       "Pattern": "**"
     }
   ],
-  "Assets": [
-    {
-      "Identity": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
-      "SourceId": "GestionProjet",
-      "SourceType": "Discovered",
-      "ContentRoot": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\",
-      "BasePath": "_content/GestionProjet",
-      "RelativePath": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction#[.{fingerprint}]?.pdf",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "Fingerprint": "0komhqe3su",
-      "Integrity": "0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\uploads\\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf"
-    }
-  ],
-  "Endpoints": [
-    {
-      "Route": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.0komhqe3su.pdf",
-      "AssetFile": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1032121"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/pdf"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 23 Jan 2026 22:22:08 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "0komhqe3su"
-        },
-        {
-          "Name": "label",
-          "Value": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ="
-        }
-      ]
-    },
-    {
-      "Route": "uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
-      "AssetFile": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1032121"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/pdf"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Fri, 23 Jan 2026 22:22:08 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ="
-        }
-      ]
-    }
-  ]
+  "Assets": [],
+  "Endpoints": []
 }

@@ -388,7 +388,7 @@ namespace GestionProjet.Controllers
         /// Récupère une réunion spécifique avec tous ses détails
         /// </summary>
         [HttpGet("{id}")]
-        public async Task<ActionResult<object>> GetById(int id)
+        public async Task<ActionResult<MeetingDto>> GetById(int id)
         {
             try
             {
@@ -396,26 +396,30 @@ namespace GestionProjet.Controllers
                 var role = User.FindFirst(ClaimTypes.Role)?.Value;
 
                 var meeting = await _context.Meetings
-                    .Include(m => m.Project).ThenInclude(p => p.Owner)
-                    .Include(m => m.Attendees).ThenInclude(a => a.User)
-                    .Include(m => m.Decisions).ThenInclude(d => d.TaskItem).ThenInclude(t => t.AssignedUser)
-                    .FirstOrDefaultAsync(x => x.Id == id);
+                    .Include(m => m.Project)
+                    .Include(m => m.Attendees)
+                        .ThenInclude(a => a.User)
+                    .Include(m => m.Decisions)
+                        .ThenInclude(d => d.TaskItem)
+                            .ThenInclude(t => t.AssignedUser)  // ✅ IMPORTANT: Include pour avoir assignedUsername
+                    .Include(m => m.Decisions)
+                        .ThenInclude(d => d.TaskItem)
+                            .ThenInclude(t => t.Column)  // ✅ IMPORTANT: Include pour avoir le statut
+                    .FirstOrDefaultAsync(m => m.Id == id);
 
                 if (meeting == null)
                     return NotFound(new { error = "Réunion introuvable" });
 
-                // Vérification des permissions (sauf pour Admin)
-                if (role != "Admin")
+                // Vérification permission
+                if (role != "Admin" &&
+                    meeting.Project.OwnerId != userId &&
+                    !meeting.Attendees.Any(a => a.UserId == userId))
                 {
-                    var hasAccess = meeting.Project.OwnerId == userId ||
-                                   meeting.Attendees.Any(a => a.UserId == userId) ||
-                                   meeting.Decisions.Any(d => d.TaskItem.AssignedUserId == userId);
-
-                    if (!hasAccess)
-                        return Forbid();
+                    return Unauthorized(new { error = "Vous n'avez pas accès à cette réunion" });
                 }
 
-                return Ok(new
+                // ✅ CORRECTION: Retourner des objets de décisions complets
+                var dto = new MeetingDto
                 {
                     Id = meeting.Id,
                     MeetingDate = meeting.MeetingDate,
@@ -423,27 +427,40 @@ namespace GestionProjet.Controllers
                     EndTime = meeting.EndTime,
                     DurationMinutes = meeting.DurationMinutes,
                     ProjectId = meeting.ProjectId,
-                    ProjectTitle = meeting.Project?.Title,
-                    ProjectOwnerId = meeting.Project?.OwnerId,
-                    ProjectOwnerName = meeting.Project?.Owner?.Username,
-                    Attendees = meeting.Attendees.Select(a => a.User.Username).ToList(),
-                    AttendeesIds = meeting.Attendees.Select(a => a.UserId).ToList(),
-                    Decisions = meeting.Decisions.Select(d => new
-                    {
-                        TaskId = d.TaskItemId,
-                        Title = d.TaskItem?.Title,
-                        Description = d.TaskItem?.Description,
-                        DueDate = d.TaskItem?.DueDate,
-                        IsCompleted = d.TaskItem?.IsCompleted,
-                        AssignedTo = d.TaskItem?.AssignedUser?.Username,
-                        AssignedUserId = d.TaskItem?.AssignedUserId
-                    }).ToList(),
-                    TaskAssignedUserIds = meeting.Decisions
-                        .Where(d => d.TaskItem?.AssignedUserId != null)
-                        .Select(d => d.TaskItem.AssignedUserId.Value)
+                    ProjectTitle = meeting.Project.Title,
+                    ProjectOwnerId = meeting.Project.OwnerId,
+
+                    Attendees = meeting.Attendees
+                        .Select(a => a.User.Username)
                         .ToList(),
-                    CreatedAt = meeting.Project?.CreatedAt
-                });
+
+                    AttendeesIds = meeting.Attendees
+                        .Select(a => a.UserId)
+                        .ToList(),
+
+                    // ✅ NOUVEAU: Retourner des objets MeetingDecisionDto au lieu de strings
+                    DecisionsDetails = meeting.Decisions
+                        .Select(d => new MeetingDecisionDto
+                        {
+                            TaskId = d.TaskItemId,
+                            TaskTitle = d.TaskItem.Title,
+                            Owner = d.TaskItem.AssignedUser?.Username ?? "Non assigné",
+                            DueDate = d.TaskItem.DueDate,
+                            Percentage = d.TaskItem.Percentage,  // ✅ Poids de la tâche
+                            IsCompleted = d.TaskItem.IsCompleted,  // ✅ Statut
+                            ColumnId = d.TaskItem.ColumnId,  // ✅ ID de la colonne
+                            Description = d.TaskItem.Description,
+                            AssignedUserId = d.TaskItem.AssignedUserId
+                        })
+                        .ToList(),
+
+                    // Garder l'ancien champ pour compatibilité
+                    Decisions = meeting.Decisions
+                        .Select(d => d.TaskItem.Title)
+                        .ToList()
+                };
+
+                return Ok(dto);
             }
             catch (Exception ex)
             {
@@ -617,6 +634,8 @@ namespace GestionProjet.Controllers
 
                 var meeting = await _context.Meetings
                     .Include(m => m.Project)
+                    .Include(m => m.Attendees)      // ✅ AJOUTÉ
+                    .Include(m => m.Decisions)      // ✅ AJOUTÉ
                     .FirstOrDefaultAsync(m => m.Id == id);
 
                 if (meeting == null)
@@ -626,6 +645,30 @@ namespace GestionProjet.Controllers
                 if (role != "Admin" && meeting.Project.OwnerId != userId)
                     return Unauthorized(new { error = "Vous n'avez pas la permission de supprimer cette réunion" });
 
+                // ✅ SUPPRIMER LES DÉPENDANCES D'ABORD
+                // Supprimer les participants
+                if (meeting.Attendees != null && meeting.Attendees.Any())
+                {
+                    _context.MeetingAttendees.RemoveRange(meeting.Attendees);
+                }
+
+                // Supprimer les décisions
+                if (meeting.Decisions != null && meeting.Decisions.Any())
+                {
+                    _context.MeetingDecisions.RemoveRange(meeting.Decisions);
+                }
+
+                // Supprimer les notifications liées
+                var notifications = await _context.Notifications
+                    .Where(n => n.MeetingId == id)
+                    .ToListAsync();
+
+                if (notifications.Any())
+                {
+                    _context.Notifications.RemoveRange(notifications);
+                }
+
+                // Supprimer la réunion
                 _context.Meetings.Remove(meeting);
                 await _context.SaveChangesAsync();
 

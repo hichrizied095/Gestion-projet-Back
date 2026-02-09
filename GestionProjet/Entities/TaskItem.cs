@@ -10,6 +10,7 @@
         public DateTime StartDate { get; set; }    
         public DateTime DueDate { get; set; }
         public string? FilePath { get; set; }
+        public int Percentage { get; set; } = 0;  // Entre 0 et 100
         public int? AssignedUserId { get; set; }  // nullable pour ne pas forcer l’assignation
         public User? AssignedUser { get; set; }
         public string? DelayReason { get; set; }

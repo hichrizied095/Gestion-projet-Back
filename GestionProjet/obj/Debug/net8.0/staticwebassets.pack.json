@@ -1,8 +1,16 @@
 {
   "Files": [
     {
+      "Id": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf",
+      "PackagePath": "staticwebassets\\uploads\\64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf"
+    },
+    {
       "Id": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf",
       "PackagePath": "staticwebassets\\uploads\\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf"
+    },
+    {
+      "Id": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GestionProjet.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",

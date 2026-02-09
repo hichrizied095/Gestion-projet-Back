@@ -1,5 +1,17 @@
 ﻿<Project>
   <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/GestionProjet/uploads/64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).5rn10jlmfg.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5rn10jlmfg"},{"Name":"integrity","Value":"sha256-gSogQF\u002BJCDEfZktf8Vs1u0BxZNA\u002ByE2F9T0GzySqkxY="},{"Name":"label","Value":"_content/GestionProjet/uploads/64821a5f-6030-4ada-ae18-42b5358fcf44_Activit\u00E9 Not\u00E9e 2_CDC (2).pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"47193"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022gSogQF\u002BJCDEfZktf8Vs1u0BxZNA\u002ByE2F9T0GzySqkxY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 21:11:14 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/GestionProjet/uploads/64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-gSogQF\u002BJCDEfZktf8Vs1u0BxZNA\u002ByE2F9T0GzySqkxY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"47193"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022gSogQF\u002BJCDEfZktf8Vs1u0BxZNA\u002ByE2F9T0GzySqkxY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 21:11:14 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/GestionProjet/uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.0komhqe3su.pdf">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -11,6 +23,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0B46bwK8XVs\u002BeEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1032121"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00220B46bwK8XVs\u002BeEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=\u0022"},{"Name":"Last-Modified","Value":"Fri, 23 Jan 2026 22:22:08 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/GestionProjet/uploads/770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).bi3h5q2e17.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"bi3h5q2e17"},{"Name":"integrity","Value":"sha256-/Wbss8qt6LPAxsP15hsw/TZOsapj8kjI3y8UF6kbZpI="},{"Name":"label","Value":"_content/GestionProjet/uploads/770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d\u0027entreprise (1).pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4101759"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022/Wbss8qt6LPAxsP15hsw/TZOsapj8kjI3y8UF6kbZpI=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 21:10:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/GestionProjet/uploads/770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-/Wbss8qt6LPAxsP15hsw/TZOsapj8kjI3y8UF6kbZpI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4101759"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022/Wbss8qt6LPAxsP15hsw/TZOsapj8kjI3y8UF6kbZpI=\u0022"},{"Name":"Last-Modified","Value":"Tue, 03 Feb 2026 21:10:09 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

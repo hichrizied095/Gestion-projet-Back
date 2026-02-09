@@ -22,10 +22,6 @@ namespace GestionProjet.Controllers
         // ==========================================
         // STATISTIQUES GLOBALES DU DASHBOARD
         // ==========================================
-
-        /// <summary>
-        /// Récupère toutes les statistiques pour le dashboard admin
-        /// </summary>
         [HttpGet("dashboard/stats")]
         public async Task<ActionResult<object>> GetDashboardStats()
         {
@@ -38,6 +34,10 @@ namespace GestionProjet.Controllers
                 var totalUsers = await _context.Users.CountAsync();
                 var approvedUsers = await _context.Users.CountAsync(u => u.IsApproved);
                 var pendingUsers = await _context.Users.CountAsync(u => !u.IsApproved);
+
+                // ✅ NOUVEAU: Utilisateurs actifs
+                var activeUsers = await _context.Users.CountAsync(u => u.IsActive);
+                var inactiveUsers = totalUsers - activeUsers;
 
                 // Répartition des rôles
                 var roleStats = await _context.Users
@@ -73,6 +73,8 @@ namespace GestionProjet.Controllers
                     totalUsers,
                     approvedUsers,
                     pendingUsers,
+                    activeUsers,      // ✅ NOUVEAU
+                    inactiveUsers,    // ✅ NOUVEAU
                     roleStats = roleStats.ToDictionary(r => r.Role, r => r.Count),
 
                     // Projets
@@ -87,7 +89,7 @@ namespace GestionProjet.Controllers
                     todayTasks,
 
                     // Réunions
-                    upcomingMeetings = upcomingMeetings,
+                    upcomingMeetings,
                     todayMeetings,
 
                     // Progression
@@ -104,10 +106,6 @@ namespace GestionProjet.Controllers
         // ==========================================
         // TOUS LES PROJETS (ADMIN)
         // ==========================================
-
-        /// <summary>
-        /// Récupère TOUS les projets de l'application (pas de filtrage par userId)
-        /// </summary>
         [HttpGet("projects/all")]
         public async Task<ActionResult<IEnumerable<object>>> GetAllProjects()
         {
@@ -124,6 +122,9 @@ namespace GestionProjet.Controllers
                         p.CreatedAt,
                         p.OwnerId,
                         OwnerName = p.Owner.Username,
+                        // ✅ NOUVEAUX CHAMPS
+                        OwnerEmail = p.Owner.Email,
+                        OwnerDepartment = p.Owner.Department,
                         TotalTasks = p.Tasks.Count,
                         CompletedTasks = p.Tasks.Count(t => t.IsCompleted),
                         Progress = p.Tasks.Any() ? (int)((double)p.Tasks.Count(t => t.IsCompleted) / p.Tasks.Count * 100) : 0
@@ -142,10 +143,6 @@ namespace GestionProjet.Controllers
         // ==========================================
         // TOUTES LES TÂCHES (ADMIN)
         // ==========================================
-
-        /// <summary>
-        /// Récupère TOUTES les tâches de l'application
-        /// </summary>
         [HttpGet("tasks/all")]
         public async Task<ActionResult<IEnumerable<TaskItemDto>>> GetAllTasks()
         {
@@ -180,9 +177,9 @@ namespace GestionProjet.Controllers
             }
         }
 
-        /// <summary>
-        /// Récupère les tâches en retard (toutes)
-        /// </summary>
+        // ==========================================
+        // TÂCHES EN RETARD
+        // ==========================================
         [HttpGet("tasks/overdue")]
         public async Task<ActionResult<IEnumerable<TaskItemDto>>> GetOverdueTasks()
         {
@@ -218,100 +215,89 @@ namespace GestionProjet.Controllers
             }
         }
 
-        /// <summary>
-        /// Récupère les dernières tâches créées (pour activités récentes)
-        /// </summary>
-        [HttpGet("tasks/recent")]
-        public async Task<ActionResult<IEnumerable<TaskItemDto>>> GetRecentTasks([FromQuery] int limit = 10)
+        // ==========================================
+        // ✅ NOUVEAU: STATISTIQUES UTILISATEURS DÉTAILLÉES
+        // ==========================================
+        [HttpGet("users/stats")]
+        public async Task<ActionResult<IEnumerable<object>>> GetUsersStats()
         {
             try
             {
-                var tasks = await _context.Tasks
-                    .Include(t => t.AssignedUser)
-                    .Include(t => t.Project)
-                    .OrderByDescending(t => t.CreatedAt)
+                var users = await _context.Users
+                    .Where(u => u.IsApproved)
+                    .Select(u => new
+                    {
+                        u.Id,
+                        u.Username,
+                        u.Email,
+                        u.Role,
+                        u.Department,
+                        u.JobTitle,
+                        u.IsActive,
+                        u.CreatedAt,
+                        u.LastLoginDate,
+                        u.TotalTasksCompleted,
+                        u.TotalProjectsCreated,
+                        DaysSinceCreation = (DateTime.UtcNow - u.CreatedAt).Days,
+                        DaysSinceLastLogin = u.LastLoginDate.HasValue
+                            ? (DateTime.UtcNow - u.LastLoginDate.Value).Days
+                            : (int?)null
+                    })
+                    .OrderByDescending(u => u.TotalTasksCompleted)
+                    .ToListAsync();
+
+                return Ok(users);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { error = "Erreur lors de la récupération des statistiques utilisateurs", details = ex.Message });
+            }
+        }
+
+        // ==========================================
+        // ✅ NOUVEAU: TOP UTILISATEURS PAR PRODUCTIVITÉ
+        // ==========================================
+        [HttpGet("users/top-performers")]
+        public async Task<ActionResult<IEnumerable<object>>> GetTopPerformers([FromQuery] int limit = 10)
+        {
+            try
+            {
+                var topUsers = await _context.Users
+                    .Where(u => u.IsApproved && u.IsActive)
+                    .OrderByDescending(u => u.TotalTasksCompleted)
+                    .ThenByDescending(u => u.TotalProjectsCreated)
                     .Take(limit)
-                    .Select(t => new TaskItemDto
+                    .Select(u => new
                     {
-                        Id = t.Id,
-                        Title = t.Title,
-                        Description = t.Description,
-                        ColumnId = t.ColumnId,
-                        IsCompleted = t.IsCompleted,
-                        StartDate = t.StartDate,
-                        DueDate = t.DueDate,
-                        ProjectId = t.ProjectId ?? 0,
-                        ProjectTitle = t.Project != null ? t.Project.Title : "Sans projet",
-                        AssignedUsername = t.AssignedUser != null ? t.AssignedUser.Username : null,
-                        DelayReason = t.DelayReason
+                        u.Id,
+                        u.Username,
+                        u.Email,
+                        u.Role,
+                        u.Department,
+                        u.ProfilePicture,
+                        u.TotalTasksCompleted,
+                        u.TotalProjectsCreated,
+                        Score = u.TotalTasksCompleted * 2 + u.TotalProjectsCreated * 5,
+                        DaysSinceCreation = (DateTime.UtcNow - u.CreatedAt).Days,
+                        Productivity = u.TotalTasksCompleted > 0 && (DateTime.UtcNow - u.CreatedAt).Days > 0
+                            ? Math.Round((double)u.TotalTasksCompleted / (DateTime.UtcNow - u.CreatedAt).Days, 2)
+                            : 0
                     })
                     .ToListAsync();
 
-                return Ok(tasks);
+                return Ok(topUsers);
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { error = "Erreur lors de la récupération des tâches récentes", details = ex.Message });
+                return StatusCode(500, new { error = "Erreur lors de la récupération du classement", details = ex.Message });
             }
         }
 
         // ==========================================
-        // TOUTES LES RÉUNIONS (ADMIN)
+        // STATISTIQUES PROJETS
         // ==========================================
-
-        /// <summary>
-        /// Récupère TOUTES les réunions (supprime le filtrage userId)
-        /// </summary>
-        [HttpGet("meetings/all")]
-        public async Task<ActionResult<IEnumerable<MeetingDto>>> GetAllMeetings()
-        {
-            try
-            {
-                var today = DateTime.Today;
-
-                var meetings = await _context.Meetings
-                    .Include(m => m.Project)
-                    .Include(m => m.Attendees).ThenInclude(a => a.User)
-                    .Include(m => m.Decisions).ThenInclude(d => d.TaskItem).ThenInclude(t => t.AssignedUser)
-                    .Where(m => m.MeetingDate >= today)
-                    .OrderBy(m => m.MeetingDate)
-                    .Select(m => new MeetingDto
-                    {
-                        Id = m.Id,
-                        MeetingDate = m.MeetingDate,
-                        StartTime = m.StartTime,
-                        EndTime = m.EndTime,
-                        DurationMinutes = m.DurationMinutes,
-                        ProjectId = m.ProjectId,
-                        ProjectTitle = m.Project.Title,
-                        ProjectOwnerId = m.Project.OwnerId,
-                        Attendees = m.Attendees.Select(a => a.User.Username).ToList(),
-                        AttendeesIds = m.Attendees.Select(a => a.UserId).ToList(),
-                        Decisions = m.Decisions.Select(d => d.TaskItem.Title).ToList(),
-                        TaskAssignedUserIds = m.Decisions
-                            .Select(d => d.TaskItem.AssignedUserId ?? 0)
-                            .Where(id => id > 0)
-                            .ToList()
-                    })
-                    .ToListAsync();
-
-                return Ok(meetings);
-            }
-            catch (Exception ex)
-            {
-                return StatusCode(500, new { error = "Erreur lors de la récupération des réunions", details = ex.Message });
-            }
-        }
-
-        // ==========================================
-        // STATISTIQUES PAR PROJET
-        // ==========================================
-
-        /// <summary>
-        /// Récupère les statistiques détaillées par projet (top 5 ou tous)
-        /// </summary>
         [HttpGet("projects/stats")]
-        public async Task<ActionResult<IEnumerable<object>>> GetProjectStats([FromQuery] int? limit = null)
+        public async Task<ActionResult<IEnumerable<object>>> GetProjectsStats([FromQuery] bool detailed = false)
         {
             try
             {
@@ -320,20 +306,25 @@ namespace GestionProjet.Controllers
                     .Include(p => p.Tasks)
                     .Select(p => new
                     {
-                        ProjectId = p.Id,
-                        ProjectName = p.Title,
+                        p.Id,
+                        p.Title,
+                        p.Description,
+                        p.CreatedAt,
                         OwnerName = p.Owner.Username,
+                        // ✅ NOUVEAUX CHAMPS
+                        OwnerEmail = p.Owner.Email,
+                        OwnerDepartment = p.Owner.Department,
                         TotalTasks = p.Tasks.Count,
                         CompletedTasks = p.Tasks.Count(t => t.IsCompleted),
                         InProgressTasks = p.Tasks.Count(t => !t.IsCompleted && t.DueDate >= DateTime.Today),
                         OverdueTasks = p.Tasks.Count(t => !t.IsCompleted && t.DueDate < DateTime.Today),
-                        Progress = p.Tasks.Any() ? (int)((double)p.Tasks.Count(t => t.IsCompleted) / p.Tasks.Count * 100) : 0,
-                        CreatedAt = p.CreatedAt
-                    })
-                    .OrderByDescending(p => p.TotalTasks);
+                        CompletionRate = p.Tasks.Any()
+                            ? Math.Round((double)p.Tasks.Count(t => t.IsCompleted) / p.Tasks.Count * 100, 1)
+                            : 0
+                    });
 
-                var projects = limit.HasValue
-                    ? await query.Take(limit.Value).ToListAsync()
+                var projects = detailed
+                    ? await query.OrderByDescending(p => p.CompletionRate).ToListAsync()
                     : await query.ToListAsync();
 
                 return Ok(projects);
@@ -347,10 +338,6 @@ namespace GestionProjet.Controllers
         // ==========================================
         // ACTIVITÉS RÉCENTES
         // ==========================================
-
-        /// <summary>
-        /// Récupère les activités récentes de tous les utilisateurs
-        /// </summary>
         [HttpGet("activities/recent")]
         public async Task<ActionResult<IEnumerable<object>>> GetRecentActivities([FromQuery] int limit = 20)
         {
@@ -358,7 +345,6 @@ namespace GestionProjet.Controllers
             {
                 var activities = new List<object>();
 
-                // Derniers projets créés
                 var recentProjects = await _context.Projects
                     .Include(p => p.Owner)
                     .OrderByDescending(p => p.CreatedAt)
@@ -372,13 +358,15 @@ namespace GestionProjet.Controllers
                         Status = "success",
                         Icon = "folder-plus",
                         UserId = p.OwnerId,
-                        UserName = p.Owner.Username
+                        UserName = p.Owner.Username,
+                        // ✅ NOUVEAUX CHAMPS
+                        UserProfilePicture = p.Owner.ProfilePicture,
+                        UserDepartment = p.Owner.Department
                     })
                     .ToListAsync();
 
                 activities.AddRange(recentProjects);
 
-                // Dernières tâches créées
                 var recentTasks = await _context.Tasks
                     .Include(t => t.AssignedUser)
                     .Include(t => t.Project)
@@ -393,15 +381,17 @@ namespace GestionProjet.Controllers
                         Status = t.IsCompleted ? "completed" : "pending",
                         Icon = "card-checklist",
                         UserId = t.AssignedUserId,
-                        UserName = t.AssignedUser != null ? t.AssignedUser.Username : "Non assigné"
+                        UserName = t.AssignedUser != null ? t.AssignedUser.Username : "Non assigné",
+                        // ✅ NOUVEAUX CHAMPS
+                        UserProfilePicture = t.AssignedUser != null ? t.AssignedUser.ProfilePicture : null
                     })
                     .ToListAsync();
 
                 activities.AddRange(recentTasks);
 
-                // Dernières réunions créées
                 var recentMeetings = await _context.Meetings
                     .Include(m => m.Project)
+                        .ThenInclude(p => p.Owner)
                     .OrderByDescending(m => m.MeetingDate)
                     .Take(5)
                     .Select(m => new
@@ -413,13 +403,14 @@ namespace GestionProjet.Controllers
                         Status = m.MeetingDate >= DateTime.Today ? "upcoming" : "past",
                         Icon = "calendar-event",
                         UserId = m.Project.OwnerId,
-                        UserName = m.Project.Owner.Username
+                        UserName = m.Project.Owner.Username,
+                        // ✅ NOUVEAUX CHAMPS
+                        UserProfilePicture = m.Project.Owner.ProfilePicture
                     })
                     .ToListAsync();
 
                 activities.AddRange(recentMeetings);
 
-                // Derniers commentaires
                 var recentComments = await _context.Comments
                     .Include(c => c.User)
                     .Include(c => c.TaskItem)
@@ -434,13 +425,14 @@ namespace GestionProjet.Controllers
                         Status = "info",
                         Icon = "chat-left-text",
                         UserId = c.UserId,
-                        UserName = c.User.Username
+                        UserName = c.User.Username,
+                        // ✅ NOUVEAUX CHAMPS
+                        UserProfilePicture = c.User.ProfilePicture
                     })
                     .ToListAsync();
 
                 activities.AddRange(recentComments);
 
-                // Trier toutes les activités par date et limiter
                 var sortedActivities = activities
                     .OrderByDescending(a => (DateTime)a.GetType().GetProperty("Date")!.GetValue(a)!)
                     .Take(limit)
@@ -457,10 +449,6 @@ namespace GestionProjet.Controllers
         // ==========================================
         // STATISTIQUES MENSUELLES
         // ==========================================
-
-        /// <summary>
-        /// Récupère les statistiques mensuelles des tâches (créées vs terminées)
-        /// </summary>
         [HttpGet("tasks/monthly-stats")]
         public async Task<ActionResult<object>> GetMonthlyTaskStats([FromQuery] int months = 6)
         {
@@ -496,14 +484,52 @@ namespace GestionProjet.Controllers
                 return StatusCode(500, new { error = "Erreur lors de la récupération des statistiques mensuelles", details = ex.Message });
             }
         }
+        // ==========================================
+        // GET: api/Admin/tasks/recent
+        // Tâches récentes (toutes)
+        // ==========================================
+        [HttpGet("tasks/recent")]
+        public async Task<ActionResult<IEnumerable<TaskItemDto>>> GetRecentTasks([FromQuery] int limit = 10)
+        {
+            try
+            {
+                var tasks = await _context.Tasks
+                    .Include(t => t.AssignedUser)
+                    .Include(t => t.Project)
+                    .Include(t => t.Column)
+                    .OrderByDescending(t => t.CreatedAt)
+                    .Take(limit)
+                    .Select(t => new TaskItemDto
+                    {
+                        Id = t.Id,
+                        Title = t.Title,
+                        Description = t.Description,
+                        ColumnId = t.ColumnId,
+                        IsCompleted = t.IsCompleted,
+                        StartDate = t.StartDate,
+                        DueDate = t.DueDate,
+                        ProjectId = t.ProjectId ?? 0,
+                        ProjectTitle = t.Project != null ? t.Project.Title : "Sans projet",
+                        AssignedUsername = t.AssignedUser != null ? t.AssignedUser.Username : null,
+                        DelayReason = t.DelayReason
+                    })
+                    .ToListAsync();
+
+                return Ok(tasks);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new
+                {
+                    error = "Erreur lors de la récupération des tâches récentes",
+                    details = ex.Message
+                });
+            }
+        }
 
         // ==========================================
         // UTILISATEURS EN ATTENTE
         // ==========================================
-
-        /// <summary>
-        /// Récupère les utilisateurs en attente d'approbation
-        /// </summary>
         [HttpGet("users/pending")]
         public async Task<ActionResult<IEnumerable<UserDto>>> GetPendingUsers()
         {
@@ -516,8 +542,15 @@ namespace GestionProjet.Controllers
                         Id = u.Id,
                         Username = u.Username,
                         Role = u.Role,
-                        IsApproved = u.IsApproved
+                        IsApproved = u.IsApproved,
+                        // ✅ NOUVEAUX CHAMPS
+                        Email = u.Email,
+                        PhoneNumber = u.PhoneNumber,
+                        Department = u.Department,
+                        JobTitle = u.JobTitle,
+                        CreatedAt = u.CreatedAt
                     })
+                    .OrderByDescending(u => u.CreatedAt)
                     .ToListAsync();
 
                 return Ok(pendingUsers);
