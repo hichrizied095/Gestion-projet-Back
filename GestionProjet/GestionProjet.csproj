@@ -20,6 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="wwwroot\chat-uploads\" />
     <Folder Include="wwwroot\uploads\" />
   </ItemGroup>
 

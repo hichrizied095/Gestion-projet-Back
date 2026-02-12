@@ -1,58 +1,22 @@
 ﻿<Project>
   <ItemGroup>
-    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf'))">
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\chat\7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx'))">
       <SourceType>Package</SourceType>
       <SourceId>GestionProjet</SourceId>
       <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
       <BasePath>_content/GestionProjet</BasePath>
-      <RelativePath>uploads/64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf</RelativePath>
+      <RelativePath>uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx</RelativePath>
       <AssetKind>All</AssetKind>
       <AssetMode>All</AssetMode>
       <AssetRole>Primary</AssetRole>
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>5rn10jlmfg</Fingerprint>
-      <Integrity>gSogQF+JCDEfZktf8Vs1u0BxZNA+yE2F9T0GzySqkxY=</Integrity>
+      <Fingerprint>12inh3jupk</Fingerprint>
+      <Integrity>1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\64821a5f-6030-4ada-ae18-42b5358fcf44_Activité Notée 2_CDC (2).pdf'))</OriginalItemSpec>
-    </StaticWebAsset>
-    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf'))">
-      <SourceType>Package</SourceType>
-      <SourceId>GestionProjet</SourceId>
-      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
-      <BasePath>_content/GestionProjet</BasePath>
-      <RelativePath>uploads/6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf</RelativePath>
-      <AssetKind>All</AssetKind>
-      <AssetMode>All</AssetMode>
-      <AssetRole>Primary</AssetRole>
-      <RelatedAsset></RelatedAsset>
-      <AssetTraitName></AssetTraitName>
-      <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>0komhqe3su</Fingerprint>
-      <Integrity>0B46bwK8XVs+eEs7/ilna7I1SnXP9r2Q/wDrwO7X/dQ=</Integrity>
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\6e32104c-b549-4167-820b-f38bcbfef13f_ChapitreI_Introduction.pdf'))</OriginalItemSpec>
-    </StaticWebAsset>
-    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf'))">
-      <SourceType>Package</SourceType>
-      <SourceId>GestionProjet</SourceId>
-      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
-      <BasePath>_content/GestionProjet</BasePath>
-      <RelativePath>uploads/770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf</RelativePath>
-      <AssetKind>All</AssetKind>
-      <AssetMode>All</AssetMode>
-      <AssetRole>Primary</AssetRole>
-      <RelatedAsset></RelatedAsset>
-      <AssetTraitName></AssetTraitName>
-      <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>bi3h5q2e17</Fingerprint>
-      <Integrity>/Wbss8qt6LPAxsP15hsw/TZOsapj8kjI3y8UF6kbZpI=</Integrity>
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\770bbafc-785d-47ba-9198-f87f68127269_resume toute les chapitresstrategie d'entreprise (1).pdf'))</OriginalItemSpec>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\chat\7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
 </Project>

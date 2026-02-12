@@ -116,7 +116,7 @@ namespace GestionProjet.Controllers
         /// <summary>
         /// Récupère les détails complets d'une tâche (commentaires, pièces jointes)
         /// </summary>
-        [AllowAnonymous] 
+        [AllowAnonymous]
         [HttpGet("{id}/details")]
         public async Task<ActionResult<TaskItemDetailsDto>> GetTaskDetails(int id)
         {

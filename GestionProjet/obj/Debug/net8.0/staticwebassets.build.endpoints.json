@@ -1,5 +1,88 @@
 {
   "Version": 1,
   "ManifestType": "Build",
-  "Endpoints": []
+  "Endpoints": [
+    {
+      "Route": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.12inh3jupk.docx",
+      "AssetFile": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9319"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Feb 2026 13:12:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "12inh3jupk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "AssetFile": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9319"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Feb 2026 13:12:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE="
+        }
+      ]
+    }
+  ]
 }

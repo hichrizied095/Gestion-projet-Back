@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "FHzjyZNV/RdJu50MD15uCf0+P2NNdXO1wp4dJ70q18c=",
+  "Hash": "u4LUM7Jiz+79DqtGJJF3ky0oQPpxAsEsLH3BNKfKY1g=",
   "Source": "GestionProjet",
   "BasePath": "_content/GestionProjet",
   "Mode": "Default",
@@ -15,6 +15,111 @@
       "Pattern": "**"
     }
   ],
-  "Assets": [],
-  "Endpoints": []
+  "Assets": [
+    {
+      "Identity": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\chat\\7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "SourceId": "GestionProjet",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\",
+      "BasePath": "_content/GestionProjet",
+      "RelativePath": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "12inh3jupk",
+      "Integrity": "1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\chat\\7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.12inh3jupk.docx",
+      "AssetFile": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\chat\\7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9319"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Feb 2026 13:12:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "12inh3jupk"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/chat/7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "AssetFile": "D:\\ProjetTest\\GestionProjet\\GestionProjet\\wwwroot\\uploads\\chat\\7caee2ca-fff2-44d4-9b03-f3e6444495e6_e006d37f-b463-4ece-b13f-f23499b76cd5.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9319"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Feb 2026 13:12:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1/eIOf9+OzOoQinEvamA2VJE5QaU2O57X1O66Ls8DsE="
+        }
+      ]
+    }
+  ]
 }
